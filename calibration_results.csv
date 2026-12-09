@@ -1,0 +1,4 @@
+scenario,fake_diseases,false_positive_rate_pct,ci_low_pct,ci_high_pct,mean_regions_significant
+A. Random genes (control),1000,3.0,2.1093603189697094,4.250368148151,0.169
+B. Brain-expressed genes,1000,22.1,19.63777255878074,24.775768382339855,2.657
+C. Co-expressed module genes,1000,100.0,99.61731014136095,100.0,33.199
